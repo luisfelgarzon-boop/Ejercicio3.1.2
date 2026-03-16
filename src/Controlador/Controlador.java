@@ -19,6 +19,7 @@ public class Controlador {
         VistaNotaTexto vista = new VistaNotaTexto();
 
         System.out.print("Ingrese una nota entre 0 y 10: ");
+        System.out.println("Este es mi otro cambio hecho");
 
         int valor = vista.pedirNota();   // entrada
         nota.setNota(valor);             // setter
